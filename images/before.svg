@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+<defs>
+<linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5A2E14"/><stop offset="0.5" stop-color="#7A4220"/><stop offset="1" stop-color="#4E2710"/></linearGradient>
+<linearGradient id="raw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9A27A"/><stop offset="1" stop-color="#B88E63"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<clipPath id="polished"><rect x="70" y="60" width="260" height="400"/></clipPath>
+</defs>
+<rect width="400" height="500" fill="#E9E3D6"/>
+<rect x="0" y="430" width="400" height="70" fill="#DCD3C1"/>
+<rect x="60" y="50" width="280" height="420" rx="6" fill="#3E1F0C"/>
+<rect x="70" y="60" width="260" height="400" fill="url(#raw)"/>
+<ellipse cx="140" cy="140" rx="40" ry="22" fill="#A98058" opacity="0.5"/><ellipse cx="270" cy="380" rx="34" ry="18" fill="#A98058" opacity="0.45"/><ellipse cx="250" cy="150" rx="18" ry="30" fill="#D9BE9C" opacity="0.6"/>
+<g clip-path="url(#polished)" fill="none" stroke-width="2">
+<path d="M90 60 C95 140 85 220 98 330" stroke="#8A6440" opacity="0.5"/>
+<path d="M130 60 C122 120 140 200 128 320" stroke="#8A6440" opacity="0.45"/>
+<path d="M175 60 C185 130 168 210 180 300" stroke="#8A6440" opacity="0.5"/>
+<path d="M220 60 C212 110 230 190 222 285" stroke="#8A6440" opacity="0.45"/>
+<path d="M265 60 C275 120 258 190 270 270" stroke="#8A6440" opacity="0.5"/>
+<path d="M305 60 C298 110 312 180 304 255" stroke="#8A6440" opacity="0.45"/>
+<path d="M90 330 C95 380 85 420 98 460" stroke="#8A6440" opacity="0.5"/>
+<path d="M130 320 C122 380 140 420 128 460" stroke="#8A6440" opacity="0.45"/>
+<path d="M180 300 C185 360 168 410 180 460" stroke="#8A6440" opacity="0.5"/>
+<path d="M222 285 C212 340 230 400 222 460" stroke="#8A6440" opacity="0.45"/>
+<path d="M270 270 C275 330 258 400 270 460" stroke="#8A6440" opacity="0.5"/>
+<path d="M304 255 C298 320 312 390 304 460" stroke="#8A6440" opacity="0.45"/>
+</g>
+
+<rect x="196" y="60" width="8" height="400" fill="#2E1608" opacity="0.6"/>
+<rect x="176" y="210" width="6" height="44" rx="3" fill="#9A9488"/>
+<rect x="218" y="210" width="6" height="44" rx="3" fill="#9A9488"/>
+</svg>
