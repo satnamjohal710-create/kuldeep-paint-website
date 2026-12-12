@@ -21,5 +21,5 @@ In Render, open the site › **Settings** › **Custom Domains** › add `paint-
 
 ## Things to change before going fully live
 
-- Phone number: replace `14313236889` in `index.html` and `i18n.js` (format: country code + number, no spaces, for example `919876543210`).
+- Phone number: replace `919803316109` in `index.html` and `i18n.js` (format: country code + number, no spaces, for example `919876543210`).
 - Painting rate: `RATE_LO` and `RATE_HI` at the top of `i18n.js`.

@@ -1,4 +1,4 @@
-var PHONE = "14313236889";
+var PHONE = "919803316109";
 var RATE_LO = 15, RATE_HI = 20;
 var WALL_AREA = { room: 550, b1: 1800, b2: 3200, b3: 4500, b4: 6500 };
 var COMBOS = [
