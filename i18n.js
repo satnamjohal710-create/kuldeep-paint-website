@@ -42,7 +42,7 @@ en: {
     { q: "Is the site visit free?", a: "Yes. We visit, check the walls or wood, and give you a clear price at no cost." },
     { q: "Which areas do you cover?", a: "Beas, Amritsar, Kapurthala, Batala and nearby villages." } ] },
   form: { label: "Free quote", h2: "Tell us about your work", sub: "Fill this in and WhatsApp opens with your details ready to send.", name: "Your name", phone: "Phone number", work: "Type of work", size: "Home size", msg: "Anything else? (optional)", submit: "Send on WhatsApp", hint: "After WhatsApp opens, you can attach photos of the walls or furniture." },
-  contact: { phone: "Phone and WhatsApp", hours: "Hours", hoursVal: "8:30 AM – 8:30 PM, every day", address: "Address", rating: "Google rating", ratingVal: "5.0 from 6 reviews", map: "Open in Google Maps" }
+  contact: { phone: "Phone and WhatsApp", email: "Email", hours: "Hours", hoursVal: "8:30 AM – 8:30 PM, every day", address: "Address", rating: "Google rating", ratingVal: "5.0 from 6 reviews", map: "Open in Google Maps" }
 },
 hi: {
   nav: { services: "सेवाएँ", work: "हमारा काम", reviews: "रिव्यू", contact: "संपर्क", call: "अभी कॉल करें" },
@@ -76,7 +76,7 @@ hi: {
     { q: "क्या साइट विज़िट मुफ़्त है?", a: "हाँ। हम आकर दीवारें या लकड़ी देखते हैं और बिना किसी शुल्क के साफ़ कीमत बताते हैं।" },
     { q: "आप किन इलाक़ों में काम करते हैं?", a: "ब्यास, अमृतसर, कपूरथला, बटाला और आसपास के गाँव।" } ] },
   form: { label: "मुफ़्त कोटेशन", h2: "अपने काम के बारे में बताएँ", sub: "यह भरें — WhatsApp आपकी जानकारी के साथ खुल जाएगा।", name: "आपका नाम", phone: "फ़ोन नंबर", work: "काम का प्रकार", size: "घर का साइज़", msg: "और कुछ? (वैकल्पिक)", submit: "WhatsApp पर भेजें", hint: "WhatsApp खुलने के बाद आप दीवार या फ़र्नीचर की फ़ोटो भी भेज सकते हैं।" },
-  contact: { phone: "फ़ोन और WhatsApp", hours: "समय", hoursVal: "सुबह 8:30 – रात 8:30, रोज़", address: "पता", rating: "Google रेटिंग", ratingVal: "6 रिव्यू में 5.0", map: "Google Maps में खोलें" }
+  contact: { phone: "फ़ोन और WhatsApp", email: "ईमेल", hours: "समय", hoursVal: "सुबह 8:30 – रात 8:30, रोज़", address: "पता", rating: "Google रेटिंग", ratingVal: "6 रिव्यू में 5.0", map: "Google Maps में खोलें" }
 },
 pa: {
   nav: { services: "ਸੇਵਾਵਾਂ", work: "ਸਾਡਾ ਕੰਮ", reviews: "ਰਿਵਿਊ", contact: "ਸੰਪਰਕ", call: "ਹੁਣੇ ਕਾਲ ਕਰੋ" },
@@ -110,7 +110,7 @@ pa: {
     { q: "ਕੀ ਸਾਈਟ ਵਿਜ਼ਿਟ ਮੁਫ਼ਤ ਹੈ?", a: "ਹਾਂ। ਅਸੀਂ ਆ ਕੇ ਕੰਧਾਂ ਜਾਂ ਲੱਕੜ ਵੇਖਦੇ ਹਾਂ ਅਤੇ ਬਿਨਾਂ ਕਿਸੇ ਖ਼ਰਚੇ ਦੇ ਸਾਫ਼ ਕੀਮਤ ਦੱਸਦੇ ਹਾਂ।" },
     { q: "ਤੁਸੀਂ ਕਿਹੜੇ ਇਲਾਕਿਆਂ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹੋ?", a: "ਬਿਆਸ, ਅੰਮ੍ਰਿਤਸਰ, ਕਪੂਰਥਲਾ, ਬਟਾਲਾ ਅਤੇ ਨੇੜਲੇ ਪਿੰਡ।" } ] },
   form: { label: "ਮੁਫ਼ਤ ਕੋਟੇਸ਼ਨ", h2: "ਆਪਣੇ ਕੰਮ ਬਾਰੇ ਦੱਸੋ", sub: "ਇਹ ਭਰੋ — WhatsApp ਤੁਹਾਡੀ ਜਾਣਕਾਰੀ ਨਾਲ ਖੁੱਲ੍ਹ ਜਾਵੇਗਾ।", name: "ਤੁਹਾਡਾ ਨਾਮ", phone: "ਫ਼ੋਨ ਨੰਬਰ", work: "ਕੰਮ ਦੀ ਕਿਸਮ", size: "ਘਰ ਦਾ ਸਾਈਜ਼", msg: "ਹੋਰ ਕੁਝ? (ਲੋੜ ਹੋਵੇ ਤਾਂ)", submit: "WhatsApp 'ਤੇ ਭੇਜੋ", hint: "WhatsApp ਖੁੱਲ੍ਹਣ ਤੋਂ ਬਾਅਦ ਤੁਸੀਂ ਕੰਧ ਜਾਂ ਫ਼ਰਨੀਚਰ ਦੀਆਂ ਫ਼ੋਟੋਆਂ ਵੀ ਭੇਜ ਸਕਦੇ ਹੋ।" },
-  contact: { phone: "ਫ਼ੋਨ ਅਤੇ WhatsApp", hours: "ਸਮਾਂ", hoursVal: "ਸਵੇਰੇ 8:30 – ਰਾਤ 8:30, ਰੋਜ਼", address: "ਪਤਾ", rating: "Google ਰੇਟਿੰਗ", ratingVal: "6 ਰਿਵਿਊ ਵਿੱਚ 5.0", map: "Google Maps ਵਿੱਚ ਖੋਲ੍ਹੋ" }
+  contact: { phone: "ਫ਼ੋਨ ਅਤੇ WhatsApp", email: "ਈਮੇਲ", hours: "ਸਮਾਂ", hoursVal: "ਸਵੇਰੇ 8:30 – ਰਾਤ 8:30, ਰੋਜ਼", address: "ਪਤਾ", rating: "Google ਰੇਟਿੰਗ", ratingVal: "6 ਰਿਵਿਊ ਵਿੱਚ 5.0", map: "Google Maps ਵਿੱਚ ਖੋਲ੍ਹੋ" }
 }
 };
 

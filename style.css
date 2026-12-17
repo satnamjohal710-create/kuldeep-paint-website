@@ -152,6 +152,7 @@ input[type=range]{width:100%;accent-color:#16302B}
 .details dt{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#9FB5AD}
 .details dd{margin:6px 0 0;font-size:18px;font-weight:600}
 .details dd a{color:#F6F3EC}
+.details .email{font-size:16px;word-break:break-all}
 .details .addr{font-size:17px;line-height:1.4}
 .map{border-radius:16px;overflow:hidden;background:#DCE5DF;aspect-ratio:16/10}
 .map iframe{width:100%;height:100%;border:0;display:block}
